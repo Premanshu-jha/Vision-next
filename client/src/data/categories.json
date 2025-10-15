@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "name": "Web Development",
+    "icon": "Code",
+    "courseCount": 45
+  },
+  {
+    "id": "2",
+    "name": "Design",
+    "icon": "Palette",
+    "courseCount": 32
+  },
+  {
+    "id": "3",
+    "name": "Data Science",
+    "icon": "Database",
+    "courseCount": 28
+  },
+  {
+    "id": "4",
+    "name": "Marketing",
+    "icon": "TrendingUp",
+    "courseCount": 24
+  },
+  {
+    "id": "5",
+    "name": "Mobile Development",
+    "icon": "Smartphone",
+    "courseCount": 18
+  },
+  {
+    "id": "6",
+    "name": "Cloud Computing",
+    "icon": "Cloud",
+    "courseCount": 22
+  },
+  {
+    "id": "7",
+    "name": "IT & Security",
+    "icon": "Shield",
+    "courseCount": 16
+  },
+  {
+    "id": "8",
+    "name": "Business",
+    "icon": "Briefcase",
+    "courseCount": 30
+  }
+]

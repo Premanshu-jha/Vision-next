@@ -1,0 +1,29 @@
+[
+  {
+    "id": "e1",
+    "userId": "user1",
+    "courseId": "1",
+    "progress": 45,
+    "enrolledAt": "2025-10-01T10:00:00Z",
+    "lastAccessed": "2025-10-14T15:30:00Z",
+    "completed": false
+  },
+  {
+    "id": "e2",
+    "userId": "user1",
+    "courseId": "3",
+    "progress": 78,
+    "enrolledAt": "2025-09-15T08:00:00Z",
+    "lastAccessed": "2025-10-15T09:20:00Z",
+    "completed": false
+  },
+  {
+    "id": "e3",
+    "userId": "user1",
+    "courseId": "6",
+    "progress": 100,
+    "enrolledAt": "2025-08-20T12:00:00Z",
+    "lastAccessed": "2025-10-10T14:00:00Z",
+    "completed": true
+  }
+]

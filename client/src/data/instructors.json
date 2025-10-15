@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "name": "Sarah Johnson",
+    "title": "Senior Web Developer & Instructor",
+    "bio": "10+ years of experience in full-stack development. Passionate about teaching and helping students achieve their goals.",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200",
+    "expertise": ["Web Development", "JavaScript", "React", "Node.js"],
+    "studentCount": 20010,
+    "courseCount": 8,
+    "rating": 4.8
+  },
+  {
+    "id": "2",
+    "name": "Michael Chen",
+    "title": "UI/UX Designer & Creative Director",
+    "bio": "Award-winning designer with expertise in creating beautiful and functional user experiences.",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200",
+    "expertise": ["UI/UX Design", "Figma", "Adobe Creative Suite", "Design Thinking"],
+    "studentCount": 20120,
+    "courseCount": 12,
+    "rating": 4.9
+  },
+  {
+    "id": "3",
+    "name": "Dr. Emily Watson",
+    "title": "Data Scientist & ML Engineer",
+    "bio": "PhD in Computer Science. Specialized in machine learning and data analytics with Fortune 500 companies.",
+    "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200",
+    "expertise": ["Data Science", "Machine Learning", "Python", "AI"],
+    "studentCount": 33880,
+    "courseCount": 15,
+    "rating": 4.8
+  },
+  {
+    "id": "4",
+    "name": "James Rodriguez",
+    "title": "Digital Marketing Expert",
+    "bio": "15 years helping businesses grow through digital marketing strategies and content creation.",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200",
+    "expertise": ["Digital Marketing", "SEO", "Content Strategy", "Social Media"],
+    "studentCount": 15230,
+    "courseCount": 10,
+    "rating": 4.6
+  },
+  {
+    "id": "5",
+    "name": "David Kim",
+    "title": "Cloud Architect & Security Specialist",
+    "bio": "AWS certified solutions architect with deep expertise in cloud computing and cybersecurity.",
+    "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200",
+    "expertise": ["Cloud Computing", "AWS", "Cybersecurity", "DevOps"],
+    "studentCount": 23790,
+    "courseCount": 9,
+    "rating": 4.9
+  }
+]

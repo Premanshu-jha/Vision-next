@@ -1,0 +1,50 @@
+[
+  {
+    "id": "lc1",
+    "courseId": "1",
+    "title": "Advanced JavaScript Patterns Live Session",
+    "description": "Join us for an in-depth look at advanced JavaScript patterns and best practices",
+    "instructor": "Sarah Johnson",
+    "scheduledAt": "2025-10-18T18:00:00Z",
+    "duration": 90,
+    "meetingUrl": "https://zoom.us/j/example1",
+    "participants": 245,
+    "maxParticipants": 500
+  },
+  {
+    "id": "lc2",
+    "courseId": "2",
+    "title": "Design System Workshop",
+    "description": "Learn how to build scalable design systems from scratch",
+    "instructor": "Michael Chen",
+    "scheduledAt": "2025-10-19T16:00:00Z",
+    "duration": 120,
+    "meetingUrl": "https://zoom.us/j/example2",
+    "participants": 180,
+    "maxParticipants": 300
+  },
+  {
+    "id": "lc3",
+    "courseId": "3",
+    "title": "Data Visualization with Python",
+    "description": "Interactive session on creating stunning visualizations",
+    "instructor": "Dr. Emily Watson",
+    "scheduledAt": "2025-10-20T19:00:00Z",
+    "duration": 90,
+    "meetingUrl": "https://zoom.us/j/example3",
+    "participants": 320,
+    "maxParticipants": 500
+  },
+  {
+    "id": "lc4",
+    "courseId": "8",
+    "title": "AWS Deployment Strategies Live Demo",
+    "description": "Live demonstration of deploying applications to AWS",
+    "instructor": "David Kim",
+    "scheduledAt": "2025-10-21T17:00:00Z",
+    "duration": 120,
+    "meetingUrl": "https://zoom.us/j/example4",
+    "participants": 156,
+    "maxParticipants": 400
+  }
+]
